@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+
+# Data & checkpoints (too large for git)
+data/
+checkpoints/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
